@@ -9,8 +9,6 @@ CHECKPOINT_PATH = (
     / "xception_model.pt"
 )
 
-
-
 def main():
     print("=" * 60)
     print("       FAKESIGHT - XCEPTION WEIGHT INSPECTION")
