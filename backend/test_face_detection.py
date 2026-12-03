@@ -3,7 +3,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from backend.services.face_detector import FaceDetector
+from services.face_detector import FaceDetector
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
