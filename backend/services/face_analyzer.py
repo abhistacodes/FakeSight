@@ -7,9 +7,9 @@ import torch
 import torch.nn.functional as F
 from PIL import Image
 
-from backend.models.face_detector.xception import build_model
-from backend.models.face_detector.transforms import get_face_transforms
-from backend.services.face_detector import FaceDetector
+from models.face_detector.xception import build_model
+from models.face_detector.transforms import get_face_transforms
+from services.face_detector import FaceDetector
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
