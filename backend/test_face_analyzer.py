@@ -1,7 +1,7 @@
 
 from pathlib import Path
 
-from backend.services.face_analyzer import FaceAnalyzer
+from services.face_analyzer import FaceAnalyzer
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
