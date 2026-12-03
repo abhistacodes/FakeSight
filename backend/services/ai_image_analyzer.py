@@ -6,8 +6,8 @@ import torch
 import torch.nn.functional as F
 from PIL import Image, UnidentifiedImageError
 
-from backend.models.ai_detector.convnext import build_model
-from backend.models.ai_detector.transforms import test_transforms
+from models.ai_detector.convnext import build_model
+from models.ai_detector.transforms import test_transforms
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
