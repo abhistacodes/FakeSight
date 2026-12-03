@@ -10,6 +10,7 @@ CHECKPOINT_PATH = (
 )
 
 
+
 def main():
     print("=" * 60)
     print("       FAKESIGHT - XCEPTION WEIGHT INSPECTION")

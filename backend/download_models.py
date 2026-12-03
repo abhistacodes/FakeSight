@@ -24,6 +24,7 @@ print("=" * 55)
 print("       FAKESIGHT - CONVNEXT MODEL DOWNLOADER")
 print("=" * 55)
 
+
 print("\nRepository:", REPO_ID)
 print("Downloading checkpoint...")
 print("This may take some time.")
