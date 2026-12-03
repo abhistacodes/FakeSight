@@ -45,3 +45,5 @@ print(f"\nCheckpoint size: {file_size:.2f} MB")
 
 print("\nNext step: Verify the downloaded checkpoint.")
 print("=" * 55)
+
+

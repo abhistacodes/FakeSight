@@ -30,6 +30,7 @@ print("Selected device: CPU")
 
 device = torch.device("cpu")
 
+
 test_tensor = torch.randn(1, 3, 224, 224).to(device)
 
 print("\nTensor device:", test_tensor.device)
