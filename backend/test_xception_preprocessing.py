@@ -4,7 +4,7 @@ from pathlib import Path
 import torch
 from PIL import Image
 
-from backend.models.face_detector.transforms import (
+from models.face_detector.transforms import (
     get_face_transforms
 )
 
