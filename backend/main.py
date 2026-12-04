@@ -4,6 +4,9 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
+
+from fastapi.middleware.cors import CORSMiddleware
+
 from starlette.concurrency import run_in_threadpool
 
 from backend.services.image_analysis_service import ImageAnalysisService
