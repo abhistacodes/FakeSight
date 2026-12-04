@@ -1,7 +1,6 @@
 
 from backend.services.image_analysis_service import ImageAnalysisService
 
-
 def main():
 
     print("=" * 60)
