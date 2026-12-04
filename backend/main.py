@@ -109,6 +109,10 @@ async def analyze_image(file: UploadFile = File(...)):
             temporary_path
         )
 
+        result["image"] = Path(
+            file.filename.replace("\\", "/")
+        ).name
+
         return result
 
     except HTTPException:
