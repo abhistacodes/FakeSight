@@ -142,11 +142,6 @@ FakeSight/
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/YOUR_USERNAME/FakeSight.git
-
-cd FakeSight
-```
 
 ### 2. Set Up the Python Environment
 
