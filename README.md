@@ -143,7 +143,7 @@ FakeSight/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FakeSight.git
+git clone https://github.com/abhistacodes/FakeSight.git
 
 cd FakeSight
 ```
