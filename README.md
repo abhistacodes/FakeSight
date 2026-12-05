@@ -345,3 +345,16 @@ Additional tests can be run using the corresponding test modules in the backend.
 - Model performance can vary depending on image quality, compression, resolution, and the types of images used.
 - The application performs inference locally and does not require a GPU, although inference speed depends on the available hardware.
 
+## 🔒 Privacy
+
+Images are uploaded to the locally running FastAPI backend for analysis. Uploaded temporary files are removed after processing by the backend.
+
+The current development setup uses local servers and does not require uploading images to an external inference service.
+
+## 🖥️ Hardware
+
+FakeSight was developed and tested on an Apple Silicon MacBook Air using CPU-based inference.
+
+A dedicated NVIDIA GPU is not required for the current implementation.
+
+
