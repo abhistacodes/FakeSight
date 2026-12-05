@@ -358,3 +358,15 @@ FakeSight was developed and tested on an Apple Silicon MacBook Air using CPU-bas
 A dedicated NVIDIA GPU is not required for the current implementation.
 
 
+## 🎯 Future Improvements
+
+Potential areas for further development include:
+
+- Model confidence calibration and evaluation.
+- Improved detection of AI-generated faces.
+- Robustness testing against compressed and resized images.
+- Batch image analysis.
+- Analysis history and downloadable reports.
+- Model performance benchmarking.
+- Deployment with a production-ready frontend and backend configuration.
+
