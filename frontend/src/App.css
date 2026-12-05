@@ -290,7 +290,7 @@ button {
 }
 
 .analyze-button:hover:not(:disabled) {
-  background: #8af0d2;
+  background: #023d2b;
   transform: translateY(-1px);
 }
 
