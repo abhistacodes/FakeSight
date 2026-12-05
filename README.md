@@ -28,6 +28,7 @@ Users can upload an image through a web interface and receive two independent an
 | Face Detection | OpenCV YuNet | Locates faces in images |
 | Face Manipulation Detection | Xception | Classifies detected faces as REAL or FAKE |
 
+
 ### Technology Stack
 
 | Layer | Technologies |
