@@ -253,68 +253,7 @@ Keep both backend and frontend servers running while using FakeSight.
 
 ---
 
-## 🔌 API Documentation
 
-### Health Check
-
-**Endpoint:** `GET /health`
-
-Checks whether the backend and analysis service are initialized.
-
-### Analyze Image
-
-**Endpoint:** `POST /api/analyze`
-
-Accepts an image file and returns the analysis results.
-
-**Request:** Multipart form data containing:
-
-```text
-file: <image_file>
-```
-
-**Supported formats:**
-
-- JPG
-- JPEG
-- PNG
-- WEBP
-
-**Maximum upload size:** 15 MB
-
-### Example Response Structure
-
-```json
-{
-  "image": "sample.jpg",
-  "ai_image_detection": {
-    "status": "completed",
-    "prediction": "AI_GENERATED",
-    "real_score": 12.5,
-    "ai_generated_score": 87.5
-  },
-  "face_manipulation_detection": {
-    "status": "completed",
-    "faces_detected": 2,
-    "results": [
-      {
-        "face_id": 1,
-        "prediction": "REAL",
-        "real_score": 92.0,
-        "fake_score": 8.0
-      },
-      {
-        "face_id": 2,
-        "prediction": "FAKE",
-        "real_score": 15.0,
-        "fake_score": 85.0
-      }
-    ]
-  }
-}
-```
-
-*The values above are illustrative and do not represent a measured test result.*
 
 ## 🧪 Testing
 
