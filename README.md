@@ -370,3 +370,10 @@ Potential areas for further development include:
 - Model performance benchmarking.
 - Deployment with a production-ready frontend and backend configuration.
 
+## 👨‍💻 Author
+
+**FakeSight** — An independent deep learning and computer vision project focused on image authenticity analysis.
+
+---
+
+*FakeSight is intended as an experimental image-analysis tool. Its predictions should be treated as indicators rather than definitive verification of image authenticity.*
