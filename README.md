@@ -189,7 +189,27 @@ backend/models/
     └── face_detection_yunet.onnx
 ```
 
+**AI Image Detection Checkpoint**
 
+The ConvNeXtV2 checkpoint is obtained from:
+
+[ xRayon/convnext-ai-images-detector – Hugging Face ](https://huggingface.co/xRayon/convnext-ai-images-detector)
+
+Download the required `checkpoint_phase2.pth` file and place it in the specified directory.
+
+**Face Detection Checkpoint**
+
+The YuNet ONNX model must be placed at:
+
+`backend/models/face_detector/face_detection_yunet.onnx`
+
+**Face Manipulation Checkpoint**
+
+The Xception checkpoint must be placed at:
+
+`backend/models/face_detector/xception_model.pt`
+
+The checkpoint files are required for inference and are not included in this repository by default. Make sure you have the correct compatible model weights before running the application.
 
 ### 4. Start the FastAPI Backend
 
