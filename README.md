@@ -138,3 +138,119 @@ FakeSight/
 
 *The structure above highlights the main application components. Additional test files, configuration files, and model directories may also be present.*
 
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/FakeSight.git
+
+cd FakeSight
+```
+
+### 2. Set Up the Python Environment
+
+Create a virtual environment:
+
+```bash
+python3 -m venv .venv
+```
+
+Activate it:
+
+**macOS / Linux**
+
+```bash
+source .venv/bin/activate
+```
+
+Install the backend dependencies:
+
+```bash
+pip install torch torchvision timm fastapi uvicorn python-multipart opencv-python pillow numpy
+```
+
+### 3. Configure Model Checkpoints
+
+FakeSight requires three model checkpoint files.
+
+Place them in the following locations:
+
+```text
+backend/models/
+│
+├── ai_detector/
+│   └── AI Images Detector/
+│       └── checkpoints/
+│           └── checkpoint_phase2.pth
+│
+└── face_detector/
+    ├── xception_model.pt
+    └── face_detection_yunet.onnx
+```
+
+**AI Image Detection Checkpoint**
+
+The ConvNeXtV2 checkpoint is obtained from:
+
+[ xRayon/convnext-ai-images-detector – Hugging Face ](https://huggingface.co/xRayon/convnext-ai-images-detector)
+
+Download the required `checkpoint_phase2.pth` file and place it in the specified directory.
+
+**Face Detection Checkpoint**
+
+The YuNet ONNX model must be placed at:
+
+`backend/models/face_detector/face_detection_yunet.onnx`
+
+**Face Manipulation Checkpoint**
+
+The Xception checkpoint must be placed at:
+
+`backend/models/face_detector/xception_model.pt`
+
+The checkpoint files are required for inference and are not included in this repository by default. Make sure you have the correct compatible model weights before running the application.
+
+### 4. Start the FastAPI Backend
+
+From the project root:
+
+```bash
+uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
+```
+
+The backend will be available at:
+
+- API: http://127.0.0.1:8000
+- API Documentation: http://127.0.0.1:8000/docs
+- Health Check: http://127.0.0.1:8000/health
+
+### 5. Start the React Frontend
+
+Open a separate terminal:
+
+```bash
+cd frontend
+```
+
+Install frontend dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the application:
+
+**http://localhost:5173**
+
+Keep both backend and frontend servers running while using FakeSight.
+
+---
+
+
