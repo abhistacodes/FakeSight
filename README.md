@@ -158,8 +158,6 @@ python3 -m venv .venv
 
 Activate it:
 
-**macOS / Linux**
-
 ```bash
 source .venv/bin/activate
 ```
