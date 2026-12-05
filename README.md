@@ -133,6 +133,7 @@ FakeSight/
 │
 ├── evaluation/
 │   └── test_images/
+|   └── results
 │
 ├── README.md
 └── .gitignore
