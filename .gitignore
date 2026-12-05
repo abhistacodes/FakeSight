@@ -11,9 +11,7 @@ __pycache__/
 backend/models/**/*.pth
 backend/models/**/*.pt
 
-# Evaluation images
-evaluation/test_images/
-evaluation/results/
+
 
 # Python tooling
 .pytest_cache/
