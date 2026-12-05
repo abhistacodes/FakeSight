@@ -6,7 +6,6 @@ FakeSight is a web-based image authenticity analysis application that uses deep 
 
 Users can upload an image through a web interface and receive two independent analyses: whole-image AI-generation detection and face-level manipulation detection.
 
----
 
 ## 🚀 Features
 
