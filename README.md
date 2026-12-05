@@ -8,7 +8,16 @@ Users can upload an image through a web interface and receive two independent an
 
 ---
 
+## 🚀 Features
 
+- **AI-Generated Image Detection:** Analyzes the entire image using a ConvNeXtV2 model to estimate whether it is real or AI-generated.
+- **Face Detection:** Detects multiple faces in a single image using OpenCV's YuNet face detector.
+- **Face Manipulation Detection:** Analyzes each detected face independently using an Xception-based classifier.
+- **Multiple Face Support:** Displays individual manipulation-detection results for every detected face.
+- **Image Preview:** Preview the selected image before analysis.
+- **Drag-and-Drop Upload:** Upload images through an interactive interface.
+- **Real-Time Analysis:** Connects a React frontend to a FastAPI backend.
+- **Input Validation:** Supports JPG, JPEG, PNG, and WEBP images, with a maximum upload size of 15 MB.
 
 ## 🧠 Models & Technologies
 
