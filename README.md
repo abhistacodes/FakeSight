@@ -217,6 +217,7 @@ The checkpoint files are required for inference and are not included in this rep
 
 From the project root:
 
+
 ```bash
 uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
