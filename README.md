@@ -253,4 +253,95 @@ Keep both backend and frontend servers running while using FakeSight.
 
 ---
 
+## 🔌 API Documentation
+
+### Health Check
+
+**Endpoint:** `GET /health`
+
+Checks whether the backend and analysis service are initialized.
+
+### Analyze Image
+
+**Endpoint:** `POST /api/analyze`
+
+Accepts an image file and returns the analysis results.
+
+**Request:** Multipart form data containing:
+
+```text
+file: <image_file>
+```
+
+**Supported formats:**
+
+- JPG
+- JPEG
+- PNG
+- WEBP
+
+**Maximum upload size:** 15 MB
+
+### Example Response Structure
+
+```json
+{
+  "image": "sample.jpg",
+  "ai_image_detection": {
+    "status": "completed",
+    "prediction": "AI_GENERATED",
+    "real_score": 12.5,
+    "ai_generated_score": 87.5
+  },
+  "face_manipulation_detection": {
+    "status": "completed",
+    "faces_detected": 2,
+    "results": [
+      {
+        "face_id": 1,
+        "prediction": "REAL",
+        "real_score": 92.0,
+        "fake_score": 8.0
+      },
+      {
+        "face_id": 2,
+        "prediction": "FAKE",
+        "real_score": 15.0,
+        "fake_score": 85.0
+      }
+    ]
+  }
+}
+```
+
+*The values above are illustrative and do not represent a measured test result.*
+
+## 🧪 Testing
+
+FakeSight's backend components can be tested independently and together.
+
+Run the unified image analysis test from the project root:
+
+```bash
+python -m backend.test_image_analysis_service
+```
+
+This verifies the integration of:
+
+1. ConvNeXtV2 AI image detection.
+2. YuNet face detection.
+3. Xception face manipulation detection.
+4. Unified analysis service.
+
+Additional tests can be run using the corresponding test modules in the backend.
+
+## ⚠️ Important Notes & Limitations
+
+- The AI image detector and face manipulation detector perform different tasks.
+- An AI-generated image can contain faces classified as REAL by the face manipulation model. This is not necessarily a contradiction.
+- AI-generation scores and face manipulation scores are independent model outputs.
+- Scores are not calibrated probabilities and should not be interpreted as definitive proof of authenticity or manipulation.
+- Images without detectable faces return a `no_face_detected` status for face analysis.
+- Model performance can vary depending on image quality, compression, resolution, and the types of images used.
+- The application performs inference locally and does not require a GPU, although inference speed depends on the available hardware.
 
