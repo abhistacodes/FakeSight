@@ -267,7 +267,7 @@ button {
 }
 
 .change-button {
-  background: #031225;
+  background: #243448;
   color: #dce6f2;
   border: 1px solid #40536b;
   border-radius: 8px;
@@ -290,7 +290,7 @@ button {
 }
 
 .analyze-button:hover:not(:disabled) {
-  background: #023d2b;
+  background: #8af0d2;
   transform: translateY(-1px);
 }
 
@@ -380,7 +380,7 @@ button {
   width: 32px;
   height: 32px;
   border-radius: 9px;
-  color: #044614;
+  color: #70e1c0;
   background: #203a3a;
 }
 
