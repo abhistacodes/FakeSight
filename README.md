@@ -40,6 +40,8 @@ Users can upload an image through a web interface and receive two independent an
 | Image Processing | Pillow, NumPy |
 | API Communication | REST API |
 
+
+
 ## 🏗️ System Architecture
 
 ```text
