@@ -245,9 +245,7 @@ Start the development server:
 npm run dev
 ```
 
-Open the application:
-
-**http://localhost:5173**
+Open the application:   **http://localhost:5173**
 
 Keep both backend and frontend servers running while using FakeSight.
 
