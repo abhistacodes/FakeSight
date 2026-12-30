@@ -233,13 +233,13 @@ The backend will be available at:
 Open a separate terminal:
 
 ```bash
-cd frontend
+  cd frontend
 ```
 
 Install frontend dependencies:
 
 ```bash
-npm install
+  npm install
 ```
 
 Start the development server:
