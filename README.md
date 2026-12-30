@@ -245,7 +245,7 @@ Install frontend dependencies:
 Start the development server:
 
 ```bash
-npm run dev
+  npm run dev
 ```
 
 Open the application:   **http://localhost:5173**
